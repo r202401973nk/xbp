@@ -1,6 +1,7 @@
-/* =========================
+
+/* ========================================
    01. COLOR & BASIC
-========================= */
+======================================== */
 
 :root {
   --main-bg: #F6F5F1;
@@ -54,9 +55,9 @@ img {
 }
 
 
-/* =========================
+/* ========================================
    02. HERO
-========================= */
+======================================== */
 
 .hero {
   position: relative;
@@ -68,7 +69,7 @@ img {
   overflow: hidden;
 }
 
-/* ナビゲーション */
+/* Navigation */
 
 .top-nav {
   position: relative;
@@ -117,8 +118,7 @@ img {
   transform: translate(3px, 3px);
 }
 
-
-/* ファーストビュー画像 */
+/* Main visual */
 
 .hero-inner {
   display: flex;
@@ -139,8 +139,7 @@ img {
   object-fit: contain;
 }
 
-
-/* スクロール誘導 */
+/* Scroll cue */
 
 .scroll-cue {
   position: absolute;
@@ -182,8 +181,7 @@ img {
   transform: translateY(4px);
 }
 
-
-/* ファーストビュー下端 */
+/* Hero bottom */
 
 .hero-bottom {
   position: relative;
@@ -204,14 +202,16 @@ img {
 }
 
 
-/* =========================
-   03. SECTION HEADING
-========================= */
+/* ========================================
+   03. WORKS SECTION
+======================================== */
 
 .works-section {
   position: relative;
   padding: 100px 7% 75px;
 }
+
+/* Section heading */
 
 .section-heading {
   display: flex;
@@ -253,9 +253,9 @@ img {
 }
 
 
-/* =========================
+/* ========================================
    04. WORK LIST
-========================= */
+======================================== */
 
 .works-list {
   width: 100%;
@@ -285,8 +285,7 @@ img {
   margin-bottom: 0;
 }
 
-
-/* 左右交互 */
+/* Reverse layout */
 
 .work-item.reverse {
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 0.85fr);
@@ -300,8 +299,7 @@ img {
   order: 1;
 }
 
-
-/* 大きな番号 */
+/* Number */
 
 .work-number {
   position: absolute;
@@ -323,8 +321,7 @@ img {
   left: auto;
 }
 
-
-/* 作品画像 */
+/* Photo */
 
 .photo-side {
   width: 100%;
@@ -347,8 +344,7 @@ img {
   transition: transform 0.5s ease;
 }
 
-
-/* 作品情報 */
+/* Description */
 
 .description-side {
   position: relative;
@@ -389,8 +385,7 @@ img {
   letter-spacing: 0.025em;
 }
 
-
-/* リンク */
+/* Work link */
 
 .work-link {
   display: inline-flex;
@@ -411,8 +406,7 @@ img {
   transition: transform 0.3s ease;
 }
 
-
-/* ホバー */
+/* Hover */
 
 .work-item:hover .photo-frame {
   transform: translateY(-4px);
@@ -441,9 +435,145 @@ img {
 }
 
 
-/* =========================
-   05. FOOTER
-========================= */
+/* ========================================
+   05. MORE ABOUT
+======================================== */
+
+.related-section {
+  width: min(100% - 14%, 880px);
+  margin: 100px auto 0;
+  padding-bottom: 95px;
+}
+
+/* Heading */
+
+.related-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.related-heading .hero-bottom-center {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--main-color);
+  font-family: var(--font-en);
+  font-size: 17px;
+  line-height: 1;
+}
+
+.related-kicker {
+  margin: 0;
+  color: var(--main-color);
+  font-family: var(--font-en);
+  font-size: 9px;
+  letter-spacing: 0.16em;
+}
+
+/* Related links */
+
+.related-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 55px;
+  max-width: 650px;
+  margin: 38px auto 0;
+}
+
+.related-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.related-image {
+  flex: 0 0 112px;
+  width: 112px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--sub-bg);
+}
+
+.related-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.related-copy {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding-right: 18px;
+}
+
+.related-copy h3 {
+  margin: 0;
+  font-size: clamp(13px, 1.5vw, 16px);
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.related-arrow {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  color: var(--main-color);
+  font-size: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover */
+
+.related-link:hover .related-copy h3 {
+  color: var(--main-color);
+}
+
+.related-link:hover .related-arrow {
+  transform: translate(4px, -4px);
+}
+
+
+/* ========================================
+   06. MAKING PROCESS
+======================================== */
+
+.process-section {
+  margin-top: 180px;
+  margin-bottom: 15px;
+}
+
+.process-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  width: min(100%, 620px);
+  margin: 0 auto;
+}
+
+.process-item {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+}
+
+.process-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* ========================================
+   07. FOOTER
+======================================== */
 
 .footer {
   padding: 30px 7% 22px;
@@ -489,9 +619,9 @@ img {
 }
 
 
-/* =========================
-   06. ANIMATION
-========================= */
+/* ========================================
+   08. ANIMATION
+======================================== */
 
 @keyframes scroll-line {
   0% {
@@ -504,11 +634,13 @@ img {
 }
 
 
-/* =========================
-   07. TABLET
-========================= */
+/* ========================================
+   09. TABLET
+======================================== */
 
 @media (max-width: 760px) {
+
+  /* Hero */
 
   .hero {
     min-height: 100svh;
@@ -527,6 +659,8 @@ img {
   .scroll-cue {
     right: 6%;
   }
+
+  /* Works */
 
   .works-section {
     padding: 60px 6% 65px;
@@ -562,16 +696,54 @@ img {
     margin: 12px 0 18px;
     font-size: 11px;
   }
+
+  /* More About */
+
+  .related-section {
+    width: 88%;
+    margin-top: 80px;
+    padding-bottom: 75px;
+  }
+
+  .related-heading .hero-bottom-center {
+    margin-bottom: 30px;
+  }
+
+  .related-links {
+    gap: 25px;
+    margin-top: 32px;
+  }
+
+  .related-image {
+    flex-basis: 90px;
+    width: 90px;
+  }
+
+  .related-link {
+    gap: 13px;
+  }
+
+  /* Making Process */
+
+  .process-section {
+    margin-top: 150px;
+  }
+
+  .process-gallery {
+    width: 90%;
+    gap: 10px;
+  }
+
 }
 
 
-/* =========================
-   08. MOBILE
-========================= */
+/* ========================================
+   10. MOBILE
+======================================== */
 
 @media (max-width: 520px) {
 
-  /* ファーストビュー */
+  /* Hero */
 
   .hero {
     min-height: auto;
@@ -592,8 +764,6 @@ img {
     padding: 8px 12px;
   }
 
-  /* 画像を横長のヘッダーとして表示 */
-
   .hero-inner {
     flex: none;
     width: calc(100% + 12%);
@@ -606,8 +776,6 @@ img {
     max-height: none;
     height: auto;
   }
-
-  /* スクロール誘導 */
 
   .scroll-cue {
     position: static;
@@ -626,7 +794,7 @@ img {
     font-size: 8px;
   }
 
-  /* 作品一覧 */
+  /* Works */
 
   .works-section {
     padding: 55px 22px 60px;
@@ -709,225 +877,8 @@ img {
     font-size: 13px;
   }
 
-  /* フッター */
+  /* More About */
 
-  .footer {
-    padding: 25px 6% 20px;
-  }
-}
-
-
-/* =========================
-   09. SMALL MOBILE
-========================= */
-
-@media (max-width: 360px) {
-
-  .works-section {
-    padding-right: 18px;
-    padding-left: 18px;
-  }
-
-  .hero-bottom {
-    font-size: 7px;
-  }
-
-}
-
-
-/* =========================
-   10. ACCESSIBILITY
-========================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-
-  .work-item {
-    opacity: 1;
-    transform: none;
-  }
-
-}
-
-/* =========================
-   11. RELATED CONTENT
-========================= */
-
-.related-section {
-  width: min(100% - 14%, 880px);
-  margin: 100px auto 0;
-  padding-bottom: 95px;
-}
-
-/* ✳ と MORE ABOUT */
-.related-heading {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-.related-heading .hero-bottom-center {
-  display: block;
-  margin-bottom: 10px;
-  font-size: 17px;
-  line-height: 1;
-  color: var(--main-color);
-}
-
-.related-kicker {
-  margin: 0;
-  color: var(--main-color);
-  font-family: var(--font-en);
-  font-size: 9px;
-  letter-spacing: 0.16em;
-}
-
-/* 円形リンク */
-.related-links {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 55px;
-  max-width: 650px;
-  margin: 38px auto 0;
-}
-
-.related-link {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  min-width: 0;
-}
-
-.related-image {
-  flex: 0 0 112px;
-  width: 112px;
-  aspect-ratio: 1;
-  overflow: hidden;
-  border-radius: 50%;
-  background: var(--sub-bg);
-}
-
-.related-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
-}
-
-.related-copy {
-  position: relative;
-  flex: 1;
-  min-width: 0;
-  padding-right: 18px;
-}
-
-.related-index {
-  margin: 0 0 9px;
-  color: var(--main-color);
-  font-family: var(--font-en);
-  font-size: 8px;
-  letter-spacing: 0.1em;
-}
-
-.related-copy h3 {
-  margin: 0;
-  font-size: clamp(13px, 1.5vw, 16px);
-  font-weight: 600;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
-}
-
-.related-arrow {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  color: var(--main-color);
-  font-size: 15px;
-}
-
-/* =========================
-   12. MAKING PROCESS
-========================= */
-
-.process-section {
-  margin-top: 100px;
-  margin-bottom: 15px;
-}
-
-.process-gallery {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 13px;
-  width: min(100%, 620px);
-  margin: 0 auto;
-}
-
-.process-item {
-  width: 100%;
-  aspect-ratio: 2 / 1;
-  overflow: hidden;
-}
-
-.process-item img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-/* =========================
-   13. RESPONSIVE
-========================= */
-
-@media (max-width: 760px) {
-  .related-section {
-    width: 88%;
-    margin-top: 80px;
-    padding-bottom: 75px;
-  }
-
-  .related-heading .hero-bottom-center {
-    margin-bottom: 30px;
-  }
-
-  .related-links {
-    gap: 25px;
-    margin-top: 32px;
-  }
-
-  .related-image {
-    flex-basis: 90px;
-    width: 90px;
-  }
-
-  .related-link {
-    gap: 13px;
-  }
-
-  .process-section {
-    margin-top: 85px;
-  }
-
-  .process-gallery {
-    width: 90%;
-    gap: 10px;
-  }
-}
-
-@media (max-width: 520px) {
   .related-section {
     width: calc(100% - 44px);
     margin-top: 65px;
@@ -958,64 +909,66 @@ img {
     font-size: 15px;
   }
 
+  /* Making Process */
+
   .process-section {
-    margin-top: 75px;
+    margin-top: 120px;
     margin-bottom: 10px;
   }
 
   .process-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 85%;
-    gap: 10px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
   }
-}
 
-/* =========================
-   14. RELATED ADJUSTMENT
-========================= */
+  /* Footer */
 
-/* ＊マークを上部と同じフォントで統一 */
-.related-heading .hero-bottom-center {
-  font-family: var(--font-en);
-  font-size: 17px;
-  color: var(--main-color);
-}
-
-/* リンクのホバーアニメーション */
-.related-copy h3 {
-  transition: color 0.3s ease;
-}
-
-.related-link:hover .related-copy h3 {
-  color: var(--main-color);
-}
-
-/* 矢印も少し動かす */
-.related-arrow {
-  transition: transform 0.3s ease;
-}
-
-.related-link:hover .related-arrow {
-  transform: translate(4px, -4px);
-}
-
-/* 制作過程との余白 */
-.process-section {
-  margin-top: 180px;
-}
-
-
-/* TABLET */
-@media (max-width: 760px) {
-  .process-section {
-    margin-top: 150px;
+  .footer {
+    padding: 25px 6% 20px;
   }
+
 }
 
 
-/* MOBILE */
-@media (max-width: 520px) {
-  .process-section {
-    margin-top: 120px;
+/* ========================================
+   11. SMALL MOBILE
+======================================== */
+
+@media (max-width: 360px) {
+
+  .works-section {
+    padding-right: 18px;
+    padding-left: 18px;
   }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+
+}
+
+
+/* ========================================
+   12. ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .work-item {
+    opacity: 1;
+    transform: none;
+  }
+
 }

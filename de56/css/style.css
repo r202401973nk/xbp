@@ -1,3 +1,4 @@
+
 @charset "utf-8";
 
 /* フォント */
@@ -5,11 +6,11 @@
 
 /* 全体 */
 :root {
-  --bg: #F6F5F1;
-  --accent: #7E1D22;
-  --sub-accent: #D7B6AE;
-  --sub-color: #D8D4CC;
-  --text: #292725;
+  --bg: #FAFAF6;
+  --accent: #142B4A;
+  --sub-accent: #B5D900;
+  --sub-color: #F1F3E8;
+  --text: #142B4A;
 
   --font-jp: "Noto Sans JP", sans-serif;
   --font-serif: "Noto Serif JP", serif;
@@ -57,7 +58,7 @@ body {
 }
 
 .breadcrumb a:hover {
-  color: var(--accent);
+  color: var(--sub-accent);
 }
 
 .breadcrumb span[aria-current="page"] {
@@ -82,7 +83,7 @@ h1 {
 h2 {
   margin: 2.5em 0 1.2em 1em;
   padding: 0.1em 0 0.1em 0.7em;
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--sub-accent);
   color: var(--text);
   font-size: 1.5rem;
   font-weight: 700;
@@ -127,14 +128,14 @@ ol {
 .content-frame a:not(.breadcrumb a) {
   color: var(--accent);
   text-decoration: underline;
-  text-decoration-color: var(--accent);
+  text-decoration-color: var(--sub-accent);
   text-decoration-thickness: 1.5px;
   text-underline-offset: 4px;
   transition: color 0.2s ease;
 }
 
 .content-frame a:not(.breadcrumb a):hover {
-  color: #A64A4F;
+  color: #557000;
   text-decoration-thickness: 2px;
 }
 

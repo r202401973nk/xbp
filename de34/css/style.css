@@ -182,3 +182,17 @@ ol {
     margin-left: 0.8em;
   }
 }
+/* YouTube動画 */
+.video {
+  width: 100%;
+  max-width: 800px;
+  margin: 2em auto;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: none;
+}
